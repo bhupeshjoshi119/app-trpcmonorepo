@@ -1,11 +1,11 @@
-import { z } from "zod";
 
-export const getAuthenticationMethodOutputSchema = z.object({
-  provider: z.enum(["GOOGLE_OAUTH"]),
-  displayName: z.string().optional(),
-  displayText: z.string().optional(),
-  authUrl: z.string(),
-});
-export type GetAuthenticationMethodOutputSchema = z.infer<
-  typeof getAuthenticationMethodOutputSchema
->;
+import {z} from 'zod';
+
+export const createUserWithEmailAndPasswordInput=z.object({
+  fullName:z.string().describe('full name of user'),
+  email:z.string().describe('email of the user'),
+  password:z.string().describe('password of the user')
+
+})
+
+export type createUserWithEmailAndPasswordInputType=z.infer<typeof createUserWithEmailAndPasswordInput>

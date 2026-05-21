@@ -133,3 +133,16 @@ Learn more about the power of Turborepo:
 - [Filtering](https://turborepo.com/docs/crafting-your-repository/running-tasks#using-filters)
 - [Configuration Options](https://turborepo.com/docs/reference/configuration)
 - [CLI Usage](https://turborepo.com/docs/reference/command-line-reference)
+
+
+What You Should Build Next 
+
+The natural next steps following this pattern would be:
+
+Add protectedProcedure in trpc.ts — checks ctx for a logged-in user, throws UNAUTHORIZED if not
+Add session/JWT to context.ts — parse the auth token from the request header, put user in context
+Add more services — same pattern as UserService, just a new folder in packages/services/
+Add more routes — same pattern as authRouter, just a new folder in packages/trpc/server/routes/
+The architecture is designed so that adding features never requires changing the foundation. You just add new files following the same pattern.
+
+That's the whole system. Every file has one job, every layer knows only about the layer below it, and TypeScript ties it all together without any code generation.

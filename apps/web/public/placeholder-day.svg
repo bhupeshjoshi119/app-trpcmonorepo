@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="skyDay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4facfe"/>
+      <stop offset="60%" stop-color="#74e0e8"/>
+      <stop offset="100%" stop-color="#e0f7fa"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fff9d6" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#ffe066" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#ffe066" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff9d6"/>
+      <stop offset="100%" stop-color="#ffd43b"/>
+    </linearGradient>
+    <filter id="sunFilter">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="softGlowDay">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="800" height="800" fill="url(#skyDay)"/>
+
+  <!-- Sun glow -->
+  <circle cx="600" cy="120" r="120" fill="url(#sunGlow)" filter="url(#sunFilter)"/>
+
+  <!-- Sun -->
+  <circle cx="600" cy="120" r="50" fill="url(#sunGrad)" filter="url(#softGlowDay)"/>
+  
+  <!-- Sun rays -->
+  <g opacity="0.15" stroke="#ffd43b" stroke-width="2" stroke-linecap="round">
+    <line x1="600" y1="50" x2="600" y2="30">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="3s" repeatCount="indefinite"/>
+    </line>
+    <line x1="650" y1="70" x2="668" y2="55">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="2.5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="670" y1="120" x2="690" y2="120">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="3.5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="650" y1="170" x2="668" y2="185">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="2.8s" repeatCount="indefinite"/>
+    </line>
+    <line x1="600" y1="190" x2="600" y2="210">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="3.2s" repeatCount="indefinite"/>
+    </line>
+    <line x1="550" y1="170" x2="532" y2="185">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="2.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="530" y1="120" x2="510" y2="120">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="3s" repeatCount="indefinite"/>
+    </line>
+    <line x1="550" y1="70" x2="532" y2="55">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="2.4s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <!-- Fluffy clouds - day version -->
+  <g opacity="0.4">
+    <ellipse cx="160" cy="160" rx="80" ry="30" fill="#fff"/>
+    <ellipse cx="210" cy="148" rx="55" ry="24" fill="#fff"/>
+    <ellipse cx="120" cy="152" rx="50" ry="22" fill="#fff"/>
+  </g>
+  <g opacity="0.3">
+    <ellipse cx="680" cy="260" rx="65" ry="22" fill="#fff"/>
+    <ellipse cx="720" cy="250" rx="45" ry="18" fill="#fff"/>
+    <ellipse cx="650" cy="254" rx="40" ry="16" fill="#fff"/>
+  </g>
+  <g opacity="0.25">
+    <ellipse cx="300" cy="200" rx="50" ry="16" fill="#fff"/>
+    <ellipse cx="270" cy="194" rx="35" ry="14" fill="#fff"/>
+  </g>
+
+  <!-- Birds flying -->
+  <g opacity="0.2" stroke="#2c3e50" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <path d="M120 100 Q125 95 130 100 Q135 95 140 100">
+      <animate attributeName="d" values="M120 100 Q125 95 130 100 Q135 95 140 100;M122 100 Q127 93 132 100 Q137 93 142 100;M120 100 Q125 95 130 100 Q135 95 140 100" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="transform" type="translate" values="0,0;30,-10;60,0" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M150 90 Q155 86 160 90 Q165 86 170 90">
+      <animate attributeName="d" values="M150 90 Q155 86 160 90 Q165 86 170 90;M152 90 Q157 84 162 90 Q167 84 172 90;M150 90 Q155 86 160 90 Q165 86 170 90" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="transform" type="translate" values="0,0;25,-8;50,0" dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Ground - green hills -->
+  <path d="M0 620 Q200 550 400 600 Q600 650 800 570 L800 800 L0 800 Z" fill="#a8e6cf" opacity="0.3"/>
+  <path d="M0 660 Q200 600 400 640 Q600 680 800 620 L800 800 L0 800 Z" fill="#d4edda" opacity="0.2"/>
+
+  <!-- Grass -->
+  <g opacity="0.25">
+    <path d="M80 650 L85 628 L90 650" stroke="#2ecc71" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M220 665 L225 640 L230 665" stroke="#27ae60" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M500 660 L505 635 L510 660" stroke="#2ecc71" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M680 645 L685 622 L690 645" stroke="#27ae60" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M360 678 L363 658 L366 678" stroke="#2ecc71" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <path d="M150 678 L153 660 L156 678" stroke="#27ae60" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Colorful flowers -->
+  <g opacity="0.2">
+    <circle cx="120" cy="668" r="4" fill="#ff6b6b"/>
+    <circle cx="120" cy="668" r="2" fill="#ffeaa7"/>
+    <circle cx="320" cy="682" r="3" fill="#a29bfe"/>
+    <circle cx="320" cy="682" r="1.5" fill="#fff"/>
+    <circle cx="560" cy="675" r="3.5" fill="#fd79a8"/>
+    <circle cx="560" cy="675" r="1.8" fill="#ffeaa7"/>
+    <circle cx="720" cy="660" r="3" fill="#ffeaa7"/>
+    <circle cx="720" cy="660" r="1.5" fill="#fff"/>
+    <circle cx="460" cy="690" r="2.5" fill="#ff6b6b"/>
+    <circle cx="250" cy="685" r="2" fill="#a29bfe"/>
+  </g>
+
+  <!-- HAPPY CAT - day version, relaxed and joyful -->
+  <g transform="translate(380, 420)">
+    <!-- Cat body -->
+    <ellipse cx="0" cy="20" rx="32" ry="28" fill="#f5a623" stroke="#e67e22" stroke-width="1.5"/>
+    
+    <!-- Cat belly -->
+    <ellipse cx="0" cy="26" rx="16" ry="14" fill="#fdebd0" opacity="0.5"/>
+    
+    <!-- Cat head -->
+    <circle cx="0" cy="-15" r="22" fill="#f5a623" stroke="#e67e22" stroke-width="1.5"/>
+    
+    <!-- Cat ears -->
+    <polygon points="-17,-28 -13,-48 -3,-30" fill="#f5a623" stroke="#e67e22" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="17,-28 13,-48 3,-30" fill="#f5a623" stroke="#e67e22" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="-14,-30 -11,-43 -5,-31" fill="#ff9ff3" opacity="0.4"/>
+    <polygon points="14,-30 11,-43 5,-31" fill="#ff9ff3" opacity="0.4"/>
+    
+    <!-- Cat stripes -->
+    <path d="M-8,-5 Q0,-8 8,-5" stroke="#e67e22" stroke-width="1.5" fill="none" opacity="0.3"/>
+    <path d="M-6,2 Q0,0 6,2" stroke="#e67e22" stroke-width="1.5" fill="none" opacity="0.3"/>
+    <path d="M-18,25 Q-12,22 -6,25" stroke="#e67e22" stroke-width="1.5" fill="none" opacity="0.2"/>
+    <path d="M6,25 Q12,22 18,25" stroke="#e67e22" stroke-width="1.5" fill="none" opacity="0.2"/>
+    
+    <!-- Happy eyes - closed crescent shapes (purring) -->
+    <path d="M-13,-18 Q-8,-23 -3,-18" stroke="#2c3e50" stroke-width="2" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M-13,-18 Q-8,-23 -3,-18;M-13,-18 Q-8,-15 -3,-18;M-13,-18 Q-8,-23 -3,-18" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M3,-18 Q8,-23 13,-18" stroke="#2c3e50" stroke-width="2" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M3,-18 Q8,-23 13,-18;M3,-18 Q8,-15 13,-18;M3,-18 Q8,-23 13,-18" dur="4s" repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Nose -->
+    <polygon points="0,-11 -2.5,-8 2.5,-8" fill="#ff6b6b" opacity="0.5"/>
+    
+    <!-- Big happy mouth -->
+    <path d="M-5,-6 Q0,-1 5,-6" stroke="#2c3e50" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="0" cy="-3" rx="4" ry="2.5" fill="#ff6b6b" opacity="0.15"/>
+    
+    <!-- Whiskers -->
+    <line x1="-13" y1="-12" x2="-28" y2="-14" stroke="#e67e22" stroke-width="1" opacity="0.3"/>
+    <line x1="-13" y1="-9" x2="-30" y2="-8" stroke="#e67e22" stroke-width="1" opacity="0.3"/>
+    <line x1="13" y1="-12" x2="28" y2="-14" stroke="#e67e22" stroke-width="1" opacity="0.3"/>
+    <line x1="13" y1="-9" x2="30" y2="-8" stroke="#e67e22" stroke-width="1" opacity="0.3"/>
+    
+    <!-- Rosy cheeks -->
+    <ellipse cx="-15" cy="-7" rx="5" ry="3" fill="#ff9ff3" opacity="0.12"/>
+    <ellipse cx="15" cy="-7" rx="5" ry="3" fill="#ff9ff3" opacity="0.12"/>
+
+    <!-- Paws - relaxed, one stretched -->
+    <path d="M-20,28 Q-30,15 -28,5" stroke="#f5a623" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <circle cx="-28" cy="5" r="4" fill="#f5a623"/>
+    <circle cx="-29" cy="3" r="1.5" fill="#e67e22" opacity="0.2"/>
+    
+    <path d="M20,28 Q35,20 40,15" stroke="#f5a623" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <circle cx="40" cy="15" r="4" fill="#f5a623"/>
+    <circle cx="39" cy="13" r="1.5" fill="#e67e22" opacity="0.2"/>
+
+    <!-- Upright happy tail -->
+    <path d="M-28,32 Q-50,20 -45,-10 Q-42,-25 -35,-22" stroke="#f5a623" stroke-width="4.5" stroke-linecap="round" fill="none">
+      <animate attributeName="d" values="M-28,32 Q-50,20 -45,-10 Q-42,-25 -35,-22;M-28,32 Q-52,22 -47,-8 Q-44,-28 -36,-25;M-28,32 Q-50,20 -45,-10 Q-42,-25 -35,-22" dur="2s" repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Gentle bounce -->
+    <animateTransform attributeName="transform" type="translate" values="380,420;380,412;380,420" dur="2.5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Floating butterflies -->
+  <g opacity="0.15">
+    <g>
+      <path d="M480 340 Q485 335 490 340 Q485 345 480 340" fill="#ff9ff3"/>
+      <path d="M490 340 Q495 335 500 340 Q495 345 490 340" fill="#a29bfe"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0;20,-15;40,0" dur="6s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <path d="M280 360 Q285 356 290 360 Q285 364 280 360" fill="#ffeaa7"/>
+      <path d="M290 360 Q295 356 300 360 Q295 364 290 360" fill="#ff9ff3"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0;-15,-10;-30,0" dur="5s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Small floating hearts (happy vibes) -->
+  <g opacity="0.15">
+    <text x="450" y="370" font-size="12" fill="#ff6b6b">
+      ♥
+      <animate attributeName="y" values="370;350;370" dur="2.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="300" y="390" font-size="9" fill="#ff9ff3">
+      ♥
+      <animate attributeName="y" values="390;375;390" dur="3s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Light sparkles -->
+  <g opacity="0.1">
+    <text x="480" y="280" font-size="8" fill="#ffeaa7">
+      ✦
+      <animate attributeName="y" values="280;265;280" dur="3.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="270" y="300" font-size="6" fill="#fff">
+      ✧
+      <animate attributeName="y" values="300;288;300" dur="2.8s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Fireflies / light particles -->
+  <g opacity="0.06">
+    <circle cx="150" cy="350" r="2.5" fill="#fff">
+      <animate attributeName="opacity" values="0;0.4;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="400" r="2" fill="#fff">
+      <animate attributeName="opacity" values="0;0.3;0" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="350" cy="300" r="2" fill="#fff">
+      <animate attributeName="opacity" values="0;0.25;0" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Brand watermark -->
+  <text x="400" y="760" text-anchor="middle" font-family="system-ui" font-size="14" fill="#fff" opacity="0.06" letter-spacing="6">STREAMYST</text>
+</svg>

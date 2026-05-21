@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="50%" stop-color="#302b63"/>
+      <stop offset="100%" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="moonGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdfcfb"/>
+      <stop offset="100%" stop-color="#e2d1c3"/>
+    </linearGradient>
+    <radialGradient id="moonBg" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fff8e7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fff8e7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#81ecec" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#81ecec" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#81ecec" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a29bfe" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#a29bfe" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#a29bfe" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bigGlow">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="800" height="800" fill="url(#sky)"/>
+
+  <!-- Dancing sound waves - flowing lines -->
+  <g opacity="0.15">
+    <path d="M80 320 Q160 280 240 320 Q320 360 400 320 Q480 280 560 320 Q640 360 720 320" stroke="url(#waveGrad1)" stroke-width="2" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M80 320 Q160 280 240 320 Q320 360 400 320 Q480 280 560 320 Q640 360 720 320;M80 300 Q160 340 240 300 Q320 260 400 300 Q480 340 560 300 Q640 260 720 300;M80 320 Q160 280 240 320 Q320 360 400 320 Q480 280 560 320 Q640 360 720 320" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M60 350 Q150 310 240 350 Q330 390 420 350 Q510 310 600 350 Q690 390 780 350" stroke="url(#waveGrad2)" stroke-width="1.5" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M60 350 Q150 310 240 350 Q330 390 420 350 Q510 310 600 350 Q690 390 780 350;M60 370 Q150 330 240 370 Q330 410 420 370 Q510 330 600 370 Q690 410 780 370;M60 350 Q150 310 240 350 Q330 390 420 350 Q510 310 600 350 Q690 390 780 350" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M100 290 Q180 260 260 290 Q340 320 420 290 Q500 260 580 290 Q660 320 740 290" stroke="#fff" stroke-width="1" fill="none" opacity="0.05" stroke-linecap="round">
+      <animate attributeName="d" values="M100 290 Q180 260 260 290 Q340 320 420 290 Q500 260 580 290 Q660 320 740 290;M100 270 Q180 300 260 270 Q340 240 420 270 Q500 300 580 270 Q660 240 740 270;M100 290 Q180 260 260 290 Q340 320 420 290 Q500 260 580 290 Q660 320 740 290" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Moon section -->
+  <g transform="translate(580, 130)">
+    <circle cx="20" cy="10" r="90" fill="url(#moonBg)" filter="url(#bigGlow)"/>
+    <circle cx="20" cy="10" r="42" fill="url(#moonGlow)" filter="url(#softGlow)" opacity="0.9"/>
+    <circle cx="32" cy="2" r="6" fill="#e8d5c4" opacity="0.35"/>
+    <circle cx="10" cy="18" r="4" fill="#e8d5c4" opacity="0.25"/>
+    <circle cx="25" cy="20" r="3" fill="#e8d5c4" opacity="0.25"/>
+    <circle cx="38" cy="15" r="5" fill="#e8d5c4" opacity="0.15"/>
+    <!-- Tiny stars around moon -->
+    <text x="-30" y="-30" font-size="10" fill="#ffeaa7" opacity="0.3">
+      ✦
+      <animate attributeName="opacity" values="0.1;0.4;0.1" dur="2s" repeatCount="indefinite"/>
+    </text>
+    <text x="55" y="-15" font-size="7" fill="#fff" opacity="0.2">
+      ✧
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="3s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Scattered stars all over -->
+  <g opacity="0.5">
+    <text x="80" y="90" font-size="14" fill="#fff">✦</text>
+    <text x="280" y="50" font-size="10" fill="#fff">✧</text>
+    <text x="480" y="80" font-size="12" fill="#ffeaa7">✦</text>
+    <text x="180" y="180" font-size="7" fill="#fff">✦</text>
+    <text x="700" y="50" font-size="13" fill="#ffeaa7">✧</text>
+    <text x="60" y="250" font-size="8" fill="#fff">✧</text>
+    <text x="560" y="200" font-size="6" fill="#fff">✦</text>
+    <text x="720" y="260" font-size="9" fill="#ffeaa7">✧</text>
+    <text x="30" y="120" font-size="7" fill="#fff">✦</text>
+    <text x="420" y="30" font-size="5" fill="#fff">✧</text>
+    <text x="760" y="170" font-size="8" fill="#fff">✦</text>
+    <text x="130" y="450" font-size="6" fill="#ffeaa7">✧</text>
+  </g>
+
+  <!-- Floating music notes -->
+  <g opacity="0.2">
+    <text x="200" y="300" font-size="20" fill="#81ecec">
+      ♪
+      <animate attributeName="y" values="300;260;300" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="550" y="280" font-size="16" fill="#a29bfe">
+      ♫
+      <animate attributeName="y" values="280;240;280" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.25;0.1" dur="4s" repeatCount="indefinite"/>
+    </text>
+    <text x="660" y="380" font-size="14" fill="#fd79a8">
+      ♪
+      <animate attributeName="y" values="380;350;380" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.2;0.1" dur="2.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="160" y="220" font-size="12" fill="#81ecec">
+      ♫
+      <animate attributeName="y" values="220;195;220" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.05;0.2;0.05" dur="3.5s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Floating orbs -->
+  <g opacity="0.1">
+    <circle cx="120" cy="400" r="10" fill="#81ecec">
+      <animate attributeName="cy" values="400;370;400" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="330" r="7" fill="#fd79a8">
+      <animate attributeName="cy" values="330;305;330" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="740" cy="520" r="9" fill="#a29bfe">
+      <animate attributeName="cy" values="520;495;520" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="60" cy="560" r="5" fill="#ffeaa7">
+      <animate attributeName="cy" values="560;542;560" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Ground curve -->
+  <path d="M0 650 Q200 580 400 620 Q600 660 800 580 L800 800 L0 800 Z" fill="#1a1a2e" opacity="0.8"/>
+
+  <!-- Dancing grass tufts -->
+  <g opacity="0.15">
+    <path d="M80 640 L85 615 L90 640" stroke="#81ecec" stroke-width="2" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M80 640 L85 615 L90 640;M80 640 L85 610 L90 640;M80 640 L85 615 L90 640" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M220 655 L225 630 L230 655" stroke="#a29bfe" stroke-width="2" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M220 655 L225 630 L230 655;M220 655 L225 625 L230 655;M220 655 L225 630 L230 655" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M500 650 L505 625 L510 650" stroke="#81ecec" stroke-width="2" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M500 650 L505 625 L510 650;M500 650 L505 620 L510 650;M500 650 L505 625 L510 650" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M680 635 L685 612 L690 635" stroke="#a29bfe" stroke-width="2" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M680 635 L685 612 L690 635;M680 635 L685 607 L690 635;M680 635 L685 612 L690 635" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M360 670 L363 650 L366 670" stroke="#81ecec" stroke-width="1.5" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M360 670 L363 650 L366 670;M360 670 L363 645 L366 670;M360 670 L363 650 L366 670" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M150 668 L153 650 L156 668" stroke="#fd79a8" stroke-width="1.5" fill="none" stroke-linecap="round">
+      <animate attributeName="d" values="M150 668 L153 650 L156 668;M150 668 L153 645 L156 668;M150 668 L153 650 L156 668" dur="2.7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- DANCING CAT - playful, alive, moving -->
+  <g transform="translate(380, 410)">
+    <!-- Cat body -->
+    <ellipse cx="0" cy="20" rx="32" ry="28" fill="#2d2d5e" stroke="#4a4a8a" stroke-width="2"/>
+    
+    <!-- Cat belly -->
+    <ellipse cx="0" cy="26" rx="16" ry="14" fill="#3d3d6e" opacity="0.35"/>
+    
+    <!-- Cat head -->
+    <circle cx="0" cy="-15" r="22" fill="#2d2d5e" stroke="#4a4a8a" stroke-width="2"/>
+    
+    <!-- Cat ears -->
+    <polygon points="-17,-28 -13,-48 -3,-30" fill="#2d2d5e" stroke="#4a4a8a" stroke-width="2" stroke-linejoin="round"/>
+    <polygon points="17,-28 13,-48 3,-30" fill="#2d2d5e" stroke="#4a4a8a" stroke-width="2" stroke-linejoin="round"/>
+    <polygon points="-14,-30 -11,-43 -5,-31" fill="#fd79a8" opacity="0.4"/>
+    <polygon points="14,-30 11,-43 5,-31" fill="#fd79a8" opacity="0.4"/>
+    
+    <!-- Big cute eyes -->
+    <ellipse cx="-8" cy="-18" rx="5.5" ry="6.5" fill="#1a1a2e"/>
+    <ellipse cx="8" cy="-18" rx="5.5" ry="6.5" fill="#1a1a2e"/>
+    <ellipse cx="-8" cy="-18" rx="3.5" ry="4.5" fill="#81ecec" opacity="0.9"/>
+    <ellipse cx="8" cy="-18" rx="3.5" ry="4.5" fill="#81ecec" opacity="0.9"/>
+    <circle cx="-9" cy="-20" r="1.8" fill="#fff" opacity="0.8"/>
+    <circle cx="7" cy="-20" r="1.8" fill="#fff" opacity="0.8"/>
+    
+    <!-- Nose and mouth -->
+    <polygon points="0,-11 -2.5,-8 2.5,-8" fill="#fd79a8" opacity="0.5"/>
+    <path d="M-3.5,-6 Q0,-3 3.5,-6" stroke="#4a4a8a" stroke-width="1" fill="none" stroke-linecap="round"/>
+    
+    <!-- Whiskers -->
+    <line x1="-13" y1="-12" x2="-28" y2="-14" stroke="#4a4a8a" stroke-width="1" opacity="0.35"/>
+    <line x1="-13" y1="-9" x2="-30" y2="-8" stroke="#4a4a8a" stroke-width="1" opacity="0.35"/>
+    <line x1="13" y1="-12" x2="28" y2="-14" stroke="#4a4a8a" stroke-width="1" opacity="0.35"/>
+    <line x1="13" y1="-9" x2="30" y2="-8" stroke="#4a4a8a" stroke-width="1" opacity="0.35"/>
+    
+    <!-- Blush -->
+    <ellipse cx="-15" cy="-7" rx="4.5" ry="2.5" fill="#fd79a8" opacity="0.12"/>
+    <ellipse cx="15" cy="-7" rx="4.5" ry="2.5" fill="#fd79a8" opacity="0.12"/>
+
+    <!-- One paw up - dancing -->
+    <path d="M-18,28 Q-28,8 -22,-5" stroke="#2d2d5e" stroke-width="6" stroke-linecap="round" fill="none">
+      <animate attributeName="d" values="M-18,28 Q-28,8 -22,-5;M-18,28 Q-32,12 -26,0;M-18,28 Q-28,8 -22,-5" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="-22" cy="-5" r="4.5" fill="#2d2d5e">
+      <animate attributeName="cx" values="-22;-26;-22" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Other paw - waving/swinging -->
+    <path d="M18,28 Q32,12 38,2" stroke="#2d2d5e" stroke-width="6" stroke-linecap="round" fill="none">
+      <animate attributeName="d" values="M18,28 Q32,12 38,2;M18,28 Q36,16 42,8;M18,28 Q32,12 38,2" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="38" cy="2" r="4.5" fill="#2d2d5e">
+      <animate attributeName="cx" values="38;42;38" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Paw pads -->
+    <circle cx="-23" cy="-6" r="1.5" fill="#4a4a8a" opacity="0.3"/>
+    <circle cx="37" cy="1" r="1.5" fill="#4a4a8a" opacity="0.3"/>
+
+    <!-- Curly dancing tail -->
+    <path d="M-28,32 Q-55,22 -48,-5 Q-42,-20 -30,-15" stroke="#2d2d5e" stroke-width="4.5" stroke-linecap="round" fill="none">
+      <animate attributeName="d" values="M-28,32 Q-55,22 -48,-5 Q-42,-20 -30,-15;M-28,32 Q-58,28 -52,0 Q-46,-25 -32,-18;M-28,32 Q-55,22 -48,-5 Q-42,-20 -30,-15" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    
+    <!-- Whole body bounce -->
+    <animateTransform attributeName="transform" type="translate" values="380,410;380,398;380,410" dur="1.5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Floating hearts around the dancing cat -->
+  <g opacity="0.25">
+    <text x="450" y="370" font-size="14" fill="#fd79a8">
+      ♥
+      <animate attributeName="y" values="370;345;370" dur="2s" repeatCount="indefinite"/>
+    </text>
+    <text x="300" y="360" font-size="10" fill="#fd79a8">
+      ♥
+      <animate attributeName="y" values="360;340;360" dur="2.8s" repeatCount="indefinite"/>
+    </text>
+    <text x="470" y="340" font-size="8" fill="#fd79a8">
+      ♥
+      <animate attributeName="y" values="340;322;340" dur="3.2s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Sparkle stars near cat -->
+  <g opacity="0.2">
+    <text x="480" y="330" font-size="9" fill="#ffeaa7">
+      ✦
+      <animate attributeName="y" values="330;312;330" dur="2.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="280" y="320" font-size="7" fill="#ffeaa7">
+      ✦
+      <animate attributeName="y" values="320;305;320" dur="3.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="500" y="280" font-size="6" fill="#81ecec">
+      ✧
+      <animate attributeName="y" values="280;268;280" dur="2s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Shooting star -->
+  <g opacity="0.12">
+    <line x1="450" y1="70" x2="490" y2="110" stroke="#fff" stroke-width="1.5" stroke-linecap="round">
+      <animate attributeName="opacity" values="0;0.3;0" dur="5s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="450" cy="70" r="2" fill="#fff">
+      <animate attributeName="opacity" values="0;0.5;0" dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Tiny flowers on ground -->
+  <g opacity="0.12">
+    <circle cx="120" cy="660" r="3" fill="#fd79a8"/>
+    <circle cx="320" cy="675" r="2" fill="#a29bfe"/>
+    <circle cx="560" cy="668" r="2.5" fill="#fd79a8"/>
+    <circle cx="720" cy="650" r="2" fill="#ffeaa7"/>
+    <circle cx="460" cy="682" r="2" fill="#81ecec"/>
+    <circle cx="250" cy="678" r="1.5" fill="#fd79a8"/>
+  </g>
+
+  <!-- Fireflies -->
+  <g opacity="0.06">
+    <circle cx="200" cy="280" r="2.5" fill="#fff">
+      <animate attributeName="opacity" values="0;0.3;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="580" cy="300" r="2" fill="#fff">
+      <animate attributeName="opacity" values="0;0.2;0" dur="3.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="380" cy="200" r="2" fill="#fff">
+      <animate attributeName="opacity" values="0;0.2;0" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="70" cy="340" r="1.5" fill="#fff">
+      <animate attributeName="opacity" values="0;0.15;0" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="450" r="2" fill="#fff">
+      <animate attributeName="opacity" values="0;0.2;0" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Shooting spark trail -->
+  <g opacity="0.08">
+    <circle cx="350" cy="160" r="1.5" fill="#ffeaa7">
+      <animate attributeName="cx" values="350;370;350" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.4;0" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="360" cy="165" r="1" fill="#ffeaa7">
+      <animate attributeName="cx" values="360;380;360" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.3;0" dur="6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
